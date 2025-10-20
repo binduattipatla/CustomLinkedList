@@ -118,7 +118,7 @@ public class CustomDoubleLinkedList {
     }
 
     /**
-     * Delete at index (0..size-1) and return its value (O(min(index, size-index)))
+     * Delete at index (0.size-1) and return its value (O(min(index, size-index)))
      */
     public int deleteAt(int index) {
         checkElementIndex(index);
