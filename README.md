@@ -139,7 +139,7 @@ deleteLast() => 20
 💡 Passionate about building efficient algorithms and backend systems using Java, Spring Boot, and Python.
 
 📬 **Connect with me:**  
-[LinkedIn](https://www.linkedin.com/sankarbahunadam) • [GitHub](https://github.com/binduattipatla)
+[GitHub](https://github.com/binduattipatla)
 
 ---
 
