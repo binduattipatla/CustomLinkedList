@@ -96,8 +96,8 @@ deleteLast() => 20
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/nithinsankarbahunadam/CustomLinkedLists.git
-   cd CustomLinkedLists
+   git clone https://github.com/binduattipatla/CustomLinkedList.git
+   cd CustomLinkedList
    ```
 
 2. Open the project in any Java IDE (IntelliJ, VS Code, Eclipse)
@@ -134,12 +134,12 @@ deleteLast() => 20
 ---
 
 ## 🧑‍💻 Author
-**Nithin Sankar Bahunadam**  
+**Bindu Attipatla**  
 🎓 M.S. in Big Data Analytics & IT | University of Central Missouri  
 💡 Passionate about building efficient algorithms and backend systems using Java, Spring Boot, and Python.
 
 📬 **Connect with me:**  
-[LinkedIn](https://www.linkedin.com/sankarbahunadam) • [GitHub](https://github.com/nithinsankarbahunadam)
+[LinkedIn](https://www.linkedin.com/sankarbahunadam) • [GitHub](https://github.com/binduattipatla)
 
 ---
 
